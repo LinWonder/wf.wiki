@@ -1,4 +1,4 @@
-下面代码轻松搞定LaunchImage了~
+
 CGSize viewSize = self.window.bounds.size;
 NSString *viewOrientation = @"Portrait";    //横屏请设置成 @"Landscape"
 NSString *launchImage = nil;
