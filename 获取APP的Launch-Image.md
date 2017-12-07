@@ -1,4 +1,7 @@
+启动图(LaunchImage)的管理其实在iOS开始中算比较简单的了 尤其是Xcode引入了xcassets之后 完全是傻瓜式的操作 但是有的时候我们还是需要在Launch Image上做文章
 
+LaunchImage在APP初始化完之后会立即消失并显示APP的界面 但是有的时候我们不希望它这么快就消失(比如有的人希望有个过渡效果 有的人希望等某些设置或者数据加载完之后再消失) 这也很简单 我们只要自己把LaunchImage再显示出来并且置顶就OK了
+***
 CGSize viewSize = self.window.bounds.size;
 NSString *viewOrientation = @"Portrait";    //横屏请设置成 @"Landscape"
 NSString *launchImage = nil;
